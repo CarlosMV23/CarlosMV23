@@ -113,21 +113,6 @@ Plataforma SaaS desarrollada como proyecto académico colaborativo, con infraest
 </td>
 <td width="50%" valign="top">
 
-### EMA S.A.S.
-
-Plataforma web empresarial para la presentación de servicios y proyectos de arquitectura.
-
-![Astro](https://img.shields.io/badge/Astro-18181B?style=flat-square&logo=astro)
-![JavaScript](https://img.shields.io/badge/JavaScript-18181B?style=flat-square&logo=javascript)
-![CSS](https://img.shields.io/badge/CSS-9333EA?style=flat-square)
-
-[View repository](https://github.com/joymar300/Ema-s.a.s)
-
-</td>
-</tr>
-<tr>
-<td colspan="2">
-
 ### Python Project
 
 Proyecto académico enfocado en la resolución de problemas mediante fundamentos de programación y estructuras de datos.
