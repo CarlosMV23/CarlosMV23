@@ -19,7 +19,7 @@
 
 ## 👨‍💻 Sobre mí
 
-<img align="right" src="./assets/perfil.png" width="145" alt="Carlos Monroy"/>
+<img align="right" src="./assets/perfil.jpg" width="145" alt="Carlos Monroy"/>
 
 Soy estudiante de Ingeniería de Sistemas en la Universidad de la Costa (CUC), interesado en el desarrollo de software, la arquitectura de aplicaciones y las tecnologías en la nube.
 
