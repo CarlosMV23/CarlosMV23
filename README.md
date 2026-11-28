@@ -3,7 +3,7 @@
 
 <img src="./assets/banner.svg" width="100%" alt="Carlos Monroy"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=C084FC&center=true&vCenter=true&width=700&lines=Estudiante+de+Ingeniería+de+Sistemas;Desarrollo+de+Software;Desarrollo+Full+Stack;Siempre+aprendiendo%2C+siempre+construyendo" alt="Presentación animada"/>
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=21&pause=1000&color=C084FC&center=true&vCenter=true&width=700&lines=Estudiante+de+Ingenier%C3%ADa+de+Sistemas;Desarrollo+de+Software;Desarrollo+Full+Stack;Siempre+aprendiendo" alt="Presentación animada"/>
 
 <br>
 
