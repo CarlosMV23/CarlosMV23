@@ -1,167 +1,152 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:312e81,100:7c3aed&height=230&section=header&text=Dark-Sung&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Carlos%20Monroy%20Vásquez&descAlignY=65"/>
+<img src="./assets/banner.svg" width="100%" alt="Carlos Monroy"/>
 
-<img src="https://github.com/Dark-Sung.png" width="130" alt="Carlos Monroy Vásquez"/>
+<br>
 
-# Hola, soy Carlos Monroy Vásquez
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Estudiante+de+Ingeniería+de+Sistemas;Desarrollo+de+Software;Full+Stack+Development;Always+learning%2C+always+building"/>
-
-![Universidad](https://img.shields.io/badge/Universidad_de_la_Costa-CUC-7c3aed?style=for-the-badge)
-![Semestre](https://img.shields.io/badge/Semestre-4-312e81?style=for-the-badge)
-![Carrera](https://img.shields.io/badge/Ingeniería_de_Sistemas-181717?style=for-the-badge)
+[![Email](https://img.shields.io/badge/Institutional_Email-9333EA?style=flat-square&logo=gmail&logoColor=white)](mailto:cmonroyv@cuc.edu.co)
+[![University](https://img.shields.io/badge/Universidad_de_la_Costa-18181B?style=flat-square&logo=googlescholar&logoColor=white)](https://www.cuc.edu.co/)
+![Semester](https://img.shields.io/badge/4th_Semester-9333EA?style=flat-square)
 
 </div>
 
 ---
 
-## 👨‍💻 Sobre mí
+## About me
 
-Soy estudiante de Ingeniería de Sistemas en la Universidad de la Costa, Barranquilla, Colombia. Me interesa el desarrollo de software y la creación de soluciones tecnológicas mediante aplicaciones web, bases de datos y servicios en la nube.
+Soy estudiante de Ingeniería de Sistemas en la Universidad de la Costa (CUC), interesado en el desarrollo de software, la arquitectura de aplicaciones y las tecnologías en la nube.
 
-Disfruto aprender nuevas tecnologías, experimentar con diferentes herramientas de programación y participar en proyectos que me permitan aplicar los conocimientos adquiridos durante mi formación universitaria.
+Disfruto transformar ideas en aplicaciones funcionales, explorar nuevas herramientas y ampliar mis conocimientos mediante proyectos académicos y personales.
 
-Mi objetivo es continuar fortaleciendo mis habilidades como desarrollador Full Stack y adquirir experiencia en el diseño de aplicaciones funcionales, mantenibles y escalables.
+<img align="right" src="https://github.com/CarlosMV23.png" width="115" alt="Carlos Monroy"/>
 
-## 🎓 Información académica
+- **Universidad:** Universidad de la Costa.
+- **Carrera:** Ingeniería de Sistemas.
+- **Semestre:** Cuarto semestre.
+- **Correo:** cmonroyv@cuc.edu.co
+- **Ubicación:** Barranquilla, Colombia.
 
-| Información | Descripción |
-| :--- | :--- |
-| Nombre | Carlos Monroy Vásquez |
-| Universidad | Universidad de la Costa (CUC) |
-| Programa | Ingeniería de Sistemas |
-| Semestre | Cuarto semestre |
-| Correo institucional | cmonroyv@cuc.edu.co |
-| Ubicación | Barranquilla, Colombia |
+<br clear="both"/>
 
 ---
 
-## 🧠 Intereses
+## Interests & Hobbies
 
-- Desarrollo de aplicaciones web Full Stack.
-- Ingeniería y arquitectura de software.
-- Computación en la nube e infraestructura AWS.
-- Diseño y administración de bases de datos.
-- Automatización de procesos y despliegue de aplicaciones.
-- Aprendizaje de nuevas tecnologías.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-## 🎮 Gustos y hobbies
+### Interests
 
-- Programar y desarrollar proyectos personales.
-- Jugar videojuegos.
-- Ver anime y leer manga.
-- Explorar herramientas y tecnologías emergentes.
-- Resolver problemas mediante la programación.
+- Full Stack Development
+- Software Architecture
+- Cloud Computing
+- Database Management
+- CI/CD & Automation
+- Web Development
+
+</td>
+<td width="50%" valign="top">
+
+### Hobbies & Likes
+
+- Videojuegos
+- Anime y manga
+- Programación
+- Tecnología y hardware
+- Proyectos personales
+- Aprendizaje autodidacta
+
+</td>
+</tr>
+</table>
+
+---
+
+## Tech Stack
 
 <div align="center">
 
-![Gaming](https://img.shields.io/badge/Gaming-181717?style=for-the-badge&logo=steam&logoColor=white)
-![Anime](https://img.shields.io/badge/Anime-7c3aed?style=for-the-badge)
-![Coding](https://img.shields.io/badge/Coding-312e81?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+**Programming Languages**
+
+<img src="https://skillicons.dev/icons?i=js,ts,py,java,php&theme=dark" alt="JavaScript, TypeScript, Python, Java, PHP"/>
+
+<br>
+
+**Frontend Development**
+
+<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,astro,tailwind,bootstrap&theme=dark" alt="Frontend technologies"/>
+
+<br>
+
+**Backend & Databases**
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,mysql,postgres&theme=dark" alt="Backend and databases"/>
+
+<br>
+
+**Cloud & Development Tools**
+
+<img src="https://skillicons.dev/icons?i=aws,firebase,vercel,git,github,githubactions,vscode&theme=dark" alt="Cloud and development tools"/>
 
 </div>
 
 ---
 
-## 💻 Tecnologías y herramientas
+## Featured Projects
 
-<div align="center">
-
-### Lenguajes de programación
-
-<img src="https://skillicons.dev/icons?i=js,ts,python,java,php&theme=dark"/>
-
-### Desarrollo Frontend
-
-<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,astro,tailwind,bootstrap&theme=dark"/>
-
-### Desarrollo Backend
-
-<img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark"/>
-
-### Bases de datos
-
-<img src="https://skillicons.dev/icons?i=mysql,postgres&theme=dark"/>
-
-### Cloud y herramientas de desarrollo
-
-<img src="https://skillicons.dev/icons?i=aws,firebase,vercel,git,github,vscode&theme=dark"/>
-
-</div>
-
----
-
-## 🚀 Proyectos personales y académicos
+<table>
+<tr>
+<td width="50%" valign="top">
 
 ### Kordex
 
-Proyecto académico colaborativo basado en el modelo Software as a Service (SaaS), orientado al desarrollo de aplicaciones web y la implementación de infraestructura en la nube.
+Plataforma SaaS desarrollada como proyecto académico colaborativo, con infraestructura en la nube y automatización de despliegues.
 
-**Tecnologías:** TypeScript, AWS y GitHub Actions.
+![TypeScript](https://img.shields.io/badge/TypeScript-18181B?style=flat-square&logo=typescript)
+![AWS](https://img.shields.io/badge/AWS-18181B?style=flat-square)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-9333EA?style=flat-square)
 
-[![Repositorio](https://img.shields.io/badge/Ver_repositorio-7c3aed?style=for-the-badge&logo=github)](https://github.com/Dark-Sung/Kordex)
+[View repository](https://github.com/CarlosMV23/Kordex)
+
+</td>
+<td width="50%" valign="top">
 
 ### EMA S.A.S.
 
-Proyecto de desarrollo web empresarial enfocado en la presentación de servicios y proyectos relacionados con la arquitectura.
+Plataforma web empresarial para la presentación de servicios y proyectos de arquitectura.
 
-**Tecnologías:** Astro, JavaScript, HTML y CSS.
+![Astro](https://img.shields.io/badge/Astro-18181B?style=flat-square&logo=astro)
+![JavaScript](https://img.shields.io/badge/JavaScript-18181B?style=flat-square&logo=javascript)
+![CSS](https://img.shields.io/badge/CSS-9333EA?style=flat-square)
 
-[![Repositorio](https://img.shields.io/badge/Ver_repositorio-7c3aed?style=for-the-badge&logo=github)](https://github.com/joymar300/Ema-s.a.s)
+[View repository](https://github.com/joymar300/Ema-s.a.s)
 
-### Proyecto Python
+</td>
+</tr>
+<tr>
+<td colspan="2">
 
-Proyecto académico enfocado en la aplicación de fundamentos de programación, estructuras de datos y resolución de problemas mediante Python.
+### Python Project
 
-**Tecnología:** Python.
+Proyecto académico enfocado en la resolución de problemas mediante fundamentos de programación y estructuras de datos.
 
-[![Repositorio](https://img.shields.io/badge/Ver_repositorio-7c3aed?style=for-the-badge&logo=github)](https://github.com/Dark-Sung/proyecto)
+![Python](https://img.shields.io/badge/Python-18181B?style=flat-square&logo=python)
 
----
+[View repository](https://github.com/CarlosMV23/proyecto)
 
-## 📊 Estadísticas de GitHub
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Dark-Sung&show_icons=true&theme=tokyonight&hide_border=true&title_color=a78bfa&icon_color=8b5cf6"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dark-Sung&layout=compact&theme=tokyonight&hide_border=true&title_color=a78bfa"/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=Dark-Sung&theme=tokyonight&hide_border=true&ring=8B5CF6&fire=A78BFA"/>
-
-</div>
-
-## 📈 Actividad y contribuciones
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Dark-Sung&bg_color=0d1117&color=a78bfa&line=8b5cf6&point=ffffff&area=true&hide_border=true"/>
-
-</div>
+</td>
+</tr>
+</table>
 
 ---
 
-## 📬 Contacto institucional
+## GitHub Activity
 
 <div align="center">
 
-<a href="mailto:cmonroyv@cuc.edu.co">
-<img src="https://img.shields.io/badge/Correo_institucional-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://www.cuc.edu.co/">
-<img src="https://img.shields.io/badge/Universidad_de_la_Costa-7c3aed?style=for-the-badge&logo=googlescholar&logoColor=white"/>
-</a>
-
-<a href="https://github.com/Dark-Sung">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<br><br>
-
-<img src="https://komarev.com/ghpvc/?username=Dark-Sung&label=Visitas+al+perfil&color=7c3aed&style=flat-square"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=CarlosMV23&bg_color=101014&color=c084fc&line=9333ea&point=e9d5ff&area=true&hide_border=true" alt="Contribution graph"/>
 
 </div>
 
@@ -169,10 +154,9 @@ Proyecto académico enfocado en la aplicación de fundamentos de programación, 
 
 <div align="center">
 
-### Always learning. Always building.
+**LEARN · BUILD · EVOLVE**
 
-*Cada proyecto es una oportunidad para aprender algo nuevo.*
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:312e81,100:7c3aed&height=120&section=footer"/>
+*Always learning, always building.*
 
 </div>
+
