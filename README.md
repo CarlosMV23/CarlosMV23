@@ -127,18 +127,6 @@ Proyecto académico enfocado en la resolución de problemas mediante la aplicaci
 
 ---
 
-## Actividad en GitHub
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=CarlosMV23&theme=github-dark&hide_border=true&color=c084fc&line=9333ea&point=ffffff&area=true" width="100%" alt="Gráfico de contribuciones de GitHub"/>
-
-[Consultar mis contribuciones](https://github.com/CarlosMV23)
-
-</div>
-
----
-
 <div align="center">
 
 **APRENDER · CONSTRUIR · EVOLUCIONAR**
