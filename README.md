@@ -11,8 +11,6 @@
 ![Carrera](https://img.shields.io/badge/Ingeniería_de_Sistemas-18181B?style=for-the-badge)
 ![Semestre](https://img.shields.io/badge/4.º_Semestre-9333EA?style=for-the-badge)
 
-<img src="https://komarev.com/ghpvc/?username=CarlosMV23&label=Visitas+al+perfil&color=9333ea&style=flat-square" alt="Visitas al perfil"/>
-
 </div>
 
 ---
