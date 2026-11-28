@@ -5,15 +5,15 @@
 
 <br>
 
-[![Email](https://img.shields.io/badge/Institutional_Email-9333EA?style=flat-square&logo=gmail&logoColor=white)](mailto:cmonroyv@cuc.edu.co)
-[![University](https://img.shields.io/badge/Universidad_de_la_Costa-18181B?style=flat-square&logo=googlescholar&logoColor=white)](https://www.cuc.edu.co/)
-![Semester](https://img.shields.io/badge/4th_Semester-9333EA?style=flat-square)
+[![Correo](https://img.shields.io/badge/Correo_institucional-9333EA?style=flat-square&logo=gmail&logoColor=white)](mailto:cmonroyv@cuc.edu.co)
+[![Universidad](https://img.shields.io/badge/Universidad_de_la_Costa-18181B?style=flat-square&logo=googlescholar&logoColor=white)](https://www.cuc.edu.co/)
+![Semestre](https://img.shields.io/badge/Cuarto_semestre-9333EA?style=flat-square)
 
 </div>
 
 ---
 
-## About me
+## Sobre mí
 
 Soy estudiante de Ingeniería de Sistemas en la Universidad de la Costa (CUC), interesado en el desarrollo de software, la arquitectura de aplicaciones y las tecnologías en la nube.
 
@@ -24,39 +24,39 @@ Disfruto transformar ideas en aplicaciones funcionales, explorar nuevas herramie
 - **Universidad:** Universidad de la Costa.
 - **Carrera:** Ingeniería de Sistemas.
 - **Semestre:** Cuarto semestre.
-- **Correo:** cmonroyv@cuc.edu.co
+- **Correo institucional:** cmonroyv@cuc.edu.co
 - **Ubicación:** Barranquilla, Colombia.
 
 <br clear="both"/>
 
 ---
 
-## Interests & Hobbies
+## Intereses, gustos y pasatiempos
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### Interests
+### Intereses
 
-- Full Stack Development
-- Software Architecture
-- Cloud Computing
-- Database Management
-- CI/CD & Automation
-- Web Development
+- Desarrollo web Full Stack.
+- Arquitectura de software.
+- Computación en la nube.
+- Administración de bases de datos.
+- Automatización e integración continua.
+- Desarrollo de aplicaciones.
 
 </td>
 <td width="50%" valign="top">
 
-### Hobbies & Likes
+### Gustos y pasatiempos
 
-- Videojuegos
-- Anime y manga
-- Programación
-- Tecnología y hardware
-- Proyectos personales
-- Aprendizaje autodidacta
+- Videojuegos.
+- Anime y manga.
+- Programación.
+- Tecnología y hardware.
+- Desarrollo de proyectos personales.
+- Aprendizaje autodidacta.
 
 </td>
 </tr>
@@ -64,37 +64,37 @@ Disfruto transformar ideas en aplicaciones funcionales, explorar nuevas herramie
 
 ---
 
-## Tech Stack
+## Tecnologías y herramientas
 
 <div align="center">
 
-**Programming Languages**
+**Lenguajes de programación**
 
-<img src="https://skillicons.dev/icons?i=js,ts,py,java,php&theme=dark" alt="JavaScript, TypeScript, Python, Java, PHP"/>
-
-<br>
-
-**Frontend Development**
-
-<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,astro,tailwind,bootstrap&theme=dark" alt="Frontend technologies"/>
+<img src="https://skillicons.dev/icons?i=js,ts,py,java,php&theme=dark" alt="Lenguajes de programación"/>
 
 <br>
 
-**Backend & Databases**
+**Desarrollo de interfaces (Frontend)**
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,mysql,postgres&theme=dark" alt="Backend and databases"/>
+<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,astro,tailwind,bootstrap&theme=dark" alt="Tecnologías de desarrollo de interfaces"/>
 
 <br>
 
-**Cloud & Development Tools**
+**Desarrollo Backend y bases de datos**
 
-<img src="https://skillicons.dev/icons?i=aws,firebase,vercel,git,github,githubactions,vscode&theme=dark" alt="Cloud and development tools"/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,mysql,postgres&theme=dark" alt="Backend y bases de datos"/>
+
+<br>
+
+**Computación en la nube y herramientas de desarrollo**
+
+<img src="https://skillicons.dev/icons?i=aws,firebase,vercel,git,github,githubactions,vscode&theme=dark" alt="Herramientas de desarrollo"/>
 
 </div>
 
 ---
 
-## Featured Projects
+## Proyectos destacados
 
 <table>
 <tr>
@@ -108,18 +108,18 @@ Plataforma SaaS desarrollada como proyecto académico colaborativo, con infraest
 ![AWS](https://img.shields.io/badge/AWS-18181B?style=flat-square)
 ![CI/CD](https://img.shields.io/badge/CI%2FCD-9333EA?style=flat-square)
 
-[View repository](https://github.com/CarlosMV23/Kordex)
+[Ver repositorio](https://github.com/CarlosMV23/Kordex)
 
 </td>
 <td width="50%" valign="top">
 
-### Python Project
+### Proyecto Python
 
-Proyecto académico enfocado en la resolución de problemas mediante fundamentos de programación y estructuras de datos.
+Proyecto académico enfocado en la resolución de problemas mediante la aplicación de fundamentos de programación y estructuras de datos.
 
 ![Python](https://img.shields.io/badge/Python-18181B?style=flat-square&logo=python)
 
-[View repository](https://github.com/CarlosMV23/proyecto)
+[Ver repositorio](https://github.com/CarlosMV23/proyecto)
 
 </td>
 </tr>
@@ -127,11 +127,13 @@ Proyecto académico enfocado en la resolución de problemas mediante fundamentos
 
 ---
 
-## GitHub Activity
+## Actividad en GitHub
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=CarlosMV23&bg_color=101014&color=c084fc&line=9333ea&point=e9d5ff&area=true&hide_border=true" alt="Contribution graph"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=CarlosMV23&theme=github-dark&hide_border=true&color=c084fc&line=9333ea&point=ffffff&area=true" width="100%" alt="Gráfico de contribuciones de GitHub"/>
+
+[Consultar mis contribuciones](https://github.com/CarlosMV23)
 
 </div>
 
@@ -139,9 +141,8 @@ Proyecto académico enfocado en la resolución de problemas mediante fundamentos
 
 <div align="center">
 
-**LEARN · BUILD · EVOLVE**
+**APRENDER · CONSTRUIR · EVOLUCIONAR**
 
-*Always learning, always building.*
+*Siempre aprendiendo, siempre construyendo.*
 
 </div>
-
